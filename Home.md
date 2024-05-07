@@ -1,1 +1,1 @@
-Welcome to the Bots.Api wiki!
+Welcome to the Bots.Api wiki
